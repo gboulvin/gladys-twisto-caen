@@ -1,6 +1,6 @@
 {
   "name": "gladys-twisto-caen",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Twisto Caen integration for Gladys Assistant: next tram and bus departures in Caen.",
   "type": "module",

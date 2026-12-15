@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-15
+
 ### Added
 
 - First version of the Twisto Caen integration, created from the Gladys JavaScript template.
@@ -25,4 +27,5 @@ the notes of the version's GitHub Release.
 
 - The demo devices (weather station, switch, light, plug, motion sensor, camera), `src/weather.js` and their manifest entries, tests and documentation.
 
-[Unreleased]: https://github.com/gboulvin/gladys-twisto-caen/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-twisto-caen/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-twisto-caen/releases/tag/v1.1.0
